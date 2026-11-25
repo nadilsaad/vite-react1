@@ -1,7 +1,11 @@
 import { Fragment } from "react/jsx-runtime";
 
 function ListGroup() {
-  const items = ["DAR", "MUSOMA", "MOROGORO", "MWANZA"];
+  let items = ["DAR", "MUSOMA", "MOROGORO", "MWANZA"];
+  items = [];
+
+  if (items.length === 0)
+    return <p>No item found</p>
 
   return (
     <>
