@@ -1,7 +1,9 @@
 import { Fragment } from "react/jsx-runtime";
-
+import {MouseEvent} from "react";
 function ListGroup() {
   let items = ["DAR", "MUSOMA", "MOROGORO", "MWANZA"];
+  //Event handler
+  const handleClick = (event: MouseEvent) => console.log(event);
 
 
  
@@ -13,7 +15,7 @@ function ListGroup() {
       {items.length === 0 && <p>No item found</p>}
       <ul className="list-group">
         {items.map((item, index) => (
-          <li className = "list-group-item" key={item} onClick={(event) => console.log(event)}> 
+          <li className = "list-group-item" key={item} onClick={handleClick}> 
           {item}</li>
         ))}
       </ul>
